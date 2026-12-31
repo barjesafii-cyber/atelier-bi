@@ -12,7 +12,7 @@ schema = "https://developer.microsoft.com/json-schemas/fabric/item/"
 
 def dump(p, obj):
     p.parent.mkdir(exist_ok=True, parents=True)
-    p.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf8")
+    p.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf8", newline="\n")
 
 
 def meta(k, v, **kw):
@@ -268,7 +268,7 @@ dump(
         "    MEASURE 'Orders'[" + m["name"] + "] = " + m["expression"] for m in measures
     )
     + '\nEVALUATE SUMMARIZECOLUMNS(\'Calendar\'[Year], "Revenue", [Net Revenue], "Contribution", [Contribution], "Growth", [Growth YoY])\n',
-    encoding="utf8",
+    encoding="utf8", newline="\n",
 )
 (root / "src/power-query/PowerQuery.m").write_text(
     """// Optional editable query for a CSV file. The PBIP already includes compressed snapshots.
@@ -280,7 +280,8 @@ let
     + next(t for t in tables if t["name"] == "Orders")["partitions"][0]["source"][
         "expression"
     ][-3].split("Headers, ")[1]
-    + "\nin Typed\n"
+    + "\nin Typed\n",
+    encoding="utf8", newline="\n",
 )
 dump(F / "version.json", meta("versionMetadata", "1.0.0", version="2.0.0"))
 theme = {
