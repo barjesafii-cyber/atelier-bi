@@ -1,0 +1,121 @@
+ProductID,Category,Product,ListUSD
+0,Lighting,Lamp Lune 1,132.8
+1,Lighting,Lamp Mira 1,86.06
+2,Lighting,Lamp Sol 1,151.7
+3,Lighting,Lamp Dune 1,107.52
+4,Lighting,Lamp Alba 1,93.43
+5,Lighting,Lamp Lune 2,100.83
+6,Lighting,Lamp Mira 2,101.98
+7,Lighting,Lamp Sol 2,70.67
+8,Lighting,Lamp Dune 2,80.48
+9,Lighting,Lamp Alba 2,123.38
+10,Lighting,Lamp Lune 3,67.14
+11,Lighting,Lamp Mira 3,137.18
+12,Lighting,Lamp Sol 3,110.12
+13,Lighting,Lamp Dune 3,151.94
+14,Lighting,Lamp Alba 3,129.36
+15,Lighting,Lamp Lune 4,151.06
+16,Lighting,Lamp Mira 4,71.7
+17,Lighting,Lamp Sol 4,136.15
+18,Lighting,Lamp Dune 4,126.32
+19,Lighting,Lamp Alba 4,136.1
+20,Rugs,Rug Lune 1,233.36
+21,Rugs,Rug Mira 1,219.47
+22,Rugs,Rug Sol 1,148.67
+23,Rugs,Rug Dune 1,114.87
+24,Rugs,Rug Alba 1,107.02
+25,Rugs,Rug Lune 2,148.95
+26,Rugs,Rug Mira 2,165.69
+27,Rugs,Rug Sol 2,191.03
+28,Rugs,Rug Dune 2,187.53
+29,Rugs,Rug Alba 2,193.22
+30,Rugs,Rug Lune 3,129.81
+31,Rugs,Rug Mira 3,198.07
+32,Rugs,Rug Sol 3,169.66
+33,Rugs,Rug Dune 3,169.65
+34,Rugs,Rug Alba 3,256.81
+35,Rugs,Rug Lune 4,175.16
+36,Rugs,Rug Mira 4,117.27
+37,Rugs,Rug Sol 4,226.82
+38,Rugs,Rug Dune 4,185.81
+39,Rugs,Rug Alba 4,179.48
+40,Wall art,Canvas Lune 1,102.07
+41,Wall art,Canvas Mira 1,103.69
+42,Wall art,Canvas Sol 1,95.43
+43,Wall art,Canvas Dune 1,98.31
+44,Wall art,Canvas Alba 1,77.49
+45,Wall art,Canvas Lune 2,102.13
+46,Wall art,Canvas Mira 2,101.3
+47,Wall art,Canvas Sol 2,57.46
+48,Wall art,Canvas Dune 2,117.16
+49,Wall art,Canvas Alba 2,64.85
+50,Wall art,Canvas Lune 3,108.89
+51,Wall art,Canvas Mira 3,102.16
+52,Wall art,Canvas Sol 3,102.14
+53,Wall art,Canvas Dune 3,88.15
+54,Wall art,Canvas Alba 3,76.64
+55,Wall art,Canvas Lune 4,97.27
+56,Wall art,Canvas Mira 4,80.27
+57,Wall art,Canvas Sol 4,103.46
+58,Wall art,Canvas Dune 4,90.55
+59,Wall art,Canvas Alba 4,116.0
+60,Tableware,Dinner set Lune 1,59.31
+61,Tableware,Dinner set Mira 1,61.92
+62,Tableware,Dinner set Sol 1,95.68
+63,Tableware,Dinner set Dune 1,52.08
+64,Tableware,Dinner set Alba 1,69.93
+65,Tableware,Dinner set Lune 2,68.67
+66,Tableware,Dinner set Mira 2,69.32
+67,Tableware,Dinner set Sol 2,47.65
+68,Tableware,Dinner set Dune 2,91.93
+69,Tableware,Dinner set Alba 2,48.97
+70,Tableware,Dinner set Lune 3,102.2
+71,Tableware,Dinner set Mira 3,74.75
+72,Tableware,Dinner set Sol 3,57.28
+73,Tableware,Dinner set Dune 3,68.6
+74,Tableware,Dinner set Alba 3,50.94
+75,Tableware,Dinner set Lune 4,70.79
+76,Tableware,Dinner set Mira 4,98.06
+77,Tableware,Dinner set Sol 4,48.14
+78,Tableware,Dinner set Dune 4,58.25
+79,Tableware,Dinner set Alba 4,43.65
+80,Cushions,Cushion Lune 1,21.3
+81,Cushions,Cushion Mira 1,41.55
+82,Cushions,Cushion Sol 1,48.83
+83,Cushions,Cushion Dune 1,36.65
+84,Cushions,Cushion Alba 1,37.0
+85,Cushions,Cushion Lune 2,50.31
+86,Cushions,Cushion Mira 2,29.59
+87,Cushions,Cushion Sol 2,49.47
+88,Cushions,Cushion Dune 2,34.64
+89,Cushions,Cushion Alba 2,36.59
+90,Cushions,Cushion Lune 3,44.0
+91,Cushions,Cushion Mira 3,31.9
+92,Cushions,Cushion Sol 3,22.89
+93,Cushions,Cushion Dune 3,40.22
+94,Cushions,Cushion Alba 3,22.91
+95,Cushions,Cushion Lune 4,44.71
+96,Cushions,Cushion Mira 4,23.78
+97,Cushions,Cushion Sol 4,26.17
+98,Cushions,Cushion Dune 4,29.9
+99,Cushions,Cushion Alba 4,31.11
+100,Vases,Vase Lune 1,74.56
+101,Vases,Vase Mira 1,57.93
+102,Vases,Vase Sol 1,70.49
+103,Vases,Vase Dune 1,35.37
+104,Vases,Vase Alba 1,51.89
+105,Vases,Vase Lune 2,61.87
+106,Vases,Vase Mira 2,64.51
+107,Vases,Vase Sol 2,37.79
+108,Vases,Vase Dune 2,51.99
+109,Vases,Vase Alba 2,31.19
+110,Vases,Vase Lune 3,38.03
+111,Vases,Vase Mira 3,70.92
+112,Vases,Vase Sol 3,60.33
+113,Vases,Vase Dune 3,41.83
+114,Vases,Vase Alba 3,31.93
+115,Vases,Vase Lune 4,57.03
+116,Vases,Vase Mira 4,34.57
+117,Vases,Vase Sol 4,54.59
+118,Vases,Vase Dune 4,44.53
+119,Vases,Vase Alba 4,63.26
