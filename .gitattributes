@@ -8,6 +8,8 @@
 *.js text eol=lf
 *.css text eol=lf
 *.html text eol=lf
+# Count the hand-written SQLite views without overriding language detection.
+/src/sql/queries.sql linguist-detectable=true
 # Standalone exports assembled from web/ and data/ by the Python builders.
 /Dashboard.html linguist-generated=true
 /SmallStore/Dashboard-1440.html linguist-generated=true

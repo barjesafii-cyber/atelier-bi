@@ -1,12 +1,16 @@
-# ATELIER | E-commerce profitability
+# ATELIER | E-commerce profitability in Power BI
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-19566A?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-946100?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-684693?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-09786D?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-725811?style=flat-square)
+[![Power BI project](https://img.shields.io/badge/Power_BI-PBIP-F2C811?style=flat-square)](PowerBI/) [![44 DAX measures](https://img.shields.io/badge/DAX-44_measures-684693?style=flat-square)](src/dax/Measures.dax) [![Power Query](https://img.shields.io/badge/Power_Query-09786D?style=flat-square)](src/power-query/PowerQuery.pq) [![SQL](https://img.shields.io/badge/SQL-19566A?style=flat-square)](src/sql/queries.sql) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)](src/python/) [![JavaScript](https://img.shields.io/badge/JavaScript-725811?style=flat-square)](web/dashboard.js)
 
 **Why did sales grow 9.2% while contribution margin fell?**
 
 ATELIER is a fictional home décor retailer. All 50,000 orders across six markets are synthetic. No customer records or private business data were used.
 
-[Read the case study](Atelier-Case-Study.pdf) · [Power BI project](PowerBI/) · [Explore the SQL](src/sql/queries.sql) · [Review the DAX](src/dax/Measures.dax) · [Model and methods](METHODS.md)
+The [Power BI project](PowerBI/) includes an eight-page report and a [semantic model](PowerBI/Atelier.SemanticModel/model.bim) with nine tables and 44 DAX measures. The analysis tracks how marketing spend, product costs and returns affect contribution margin.
+
+[Open the Power BI project folder](PowerBI/) · [Read the case study](Atelier-Case-Study.pdf) · [Explore the SQL](src/sql/queries.sql) · [Model and methods](METHODS.md)
+
+*Companion web dashboard preview · Synthetic data*
 
 ![Overview of the interactive web dashboard](screenshots/01.png)
 
@@ -41,7 +45,7 @@ Marketing took an additional 1.32 percentage points of net sales. Lower product,
 | Offline web | [HTML template](web/template.html) · [CSS](web/dashboard.css) · [JavaScript](web/dashboard.js) |
 | Smaller example | [1,440-order dashboard](SmallStore/Dashboard-1440.html) |
 
-Edit the files in **web/** and run **python src/python/build_web.py** and **python src/python/small.py** to regenerate both self-contained dashboards. The two exports are marked as generated in [.gitattributes](.gitattributes). The source files use GitHub’s default language detection.
+Edit the files in **web/** and run **python src/python/build_web.py** and **python src/python/small.py** to regenerate both self-contained dashboards. [.gitattributes](.gitattributes) marks these two exports as generated and includes the hand-written SQLite views in language statistics. GitHub detects the languages and calculates their shares.
 
 ## Verification
 
