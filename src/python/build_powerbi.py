@@ -270,7 +270,7 @@ dump(
     + '\nEVALUATE SUMMARIZECOLUMNS(\'Calendar\'[Year], "Revenue", [Net Revenue], "Contribution", [Contribution], "Growth", [Growth YoY])\n',
     encoding="utf8", newline="\n",
 )
-(root / "src/power-query/PowerQuery.m").write_text(
+(root / "src/power-query/PowerQuery.pq").write_text(
     """// Optional editable query for a CSV file. The PBIP already includes compressed snapshots.
 (path as text) as table =>
 let

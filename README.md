@@ -36,7 +36,7 @@ Marketing took an additional 1.32 percentage points of net sales. Lower product,
 | Component | Where to start |
 | --- | --- |
 | Python | [Generate orders](src/python/generate.py) · [Reconcile metrics](src/python/check.py) · [Build the report](src/python/build_powerbi.py) |
-| Analytics | [SQLite views](src/sql/queries.sql) · [44 DAX measures](src/dax/Measures.dax) · [Optional CSV loader](src/power-query/PowerQuery.m) |
+| Analytics | [SQLite views](src/sql/queries.sql) · [44 DAX measures](src/dax/Measures.dax) · [Optional CSV loader](src/power-query/PowerQuery.pq) |
 | Power BI | [Report pages](PowerBI/Atelier.Report/definition/pages) · [Semantic model](PowerBI/Atelier.SemanticModel/model.bim) |
 | Offline web | [HTML template](web/template.html) · [CSS](web/dashboard.css) · [JavaScript](web/dashboard.js) |
 | Smaller example | [1,440-order dashboard](SmallStore/Dashboard-1440.html) |

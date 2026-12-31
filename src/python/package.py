@@ -11,7 +11,7 @@ for folder in ("PowerBI", "SmallStore", "src", "web", "data", "analysis", "scree
     for path in (root / folder).rglob("*"):
         if path.is_file() and path.suffix in {
             ".py", ".js", ".css", ".html", ".png", ".csv", ".sql", ".dax",
-            ".m", ".pbip", ".pbir", ".pbism", ".bim", ".json"
+            ".pq", ".pbip", ".pbir", ".pbism", ".bim", ".json"
         } and ".pbi" not in path.parts:
             files.append(path)
 
