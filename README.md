@@ -23,11 +23,11 @@ Marketing took an additional 1.32 percentage points of net sales. Lower product,
 
 ## Explore the project
 
-1. Download the repository as a ZIP and extract it to a short path.
+1. [Download the complete project](ATELIER.zip) and extract it to a short path. Open the extracted `atelier-bi` folder. The archive includes the full Power BI folder tree.
 2. Open `Dashboard.html` locally in a desktop browser. Select a year, market or channel. On Profitability, raise spend by 10% to see the impact at fixed demand.
 3. Run `python src/margin.py` from the project folder to reproduce the annual comparison with Python 3.12. Run `python src/validate.py` to check model snapshots and visual references.
 
-**Power BI** — [Atelier.pbip](PowerBI/Atelier.pbip) includes an editable report and semantic model. Keep the adjacent folders together and refresh in Power BI Desktop. Structural checks passed. Desktop execution is still unverified. The PDF and screenshots show the companion web dashboard.
+**Power BI** — Inside [ATELIER.zip](ATELIER.zip), `PowerBI/Atelier.pbip` includes an editable report and semantic model. Keep the adjacent folders together and refresh in Power BI Desktop. Structural checks passed. Desktop execution is still unverified. The PDF and screenshots show the companion web dashboard.
 
 ## Further analysis
 
