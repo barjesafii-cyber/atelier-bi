@@ -2,3 +2,5 @@
 *.pyc
 **/.pbi/
 *.pbix
+.ruff_cache/
+.DS_Store

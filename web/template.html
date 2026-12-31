@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier | Commerce analytics · Abdelmalek Barje</title>
+<style>/* STYLE */</style>
+<main>
+<header>
+<div class="row"><b class="logo">ATELIER<i>.</i></b><small>Home & Living &nbsp; / &nbsp; Commerce analytics</small></div>
+<div class="row"><small class="mint">Synthetic case study &nbsp; · &nbsp; USD</small>
+<div class="tools">
+<button onclick="method()">Methods</button>
+<button id="export" onclick="exportFile()">Export CSV</button>
+<button onclick="print()">Print</button></div><b class="pageno" id="pn"></b></div>
+</header>
+
+<nav></nav>
+<div class="head"><div><h1 id="title"></h1><p id="context"></p></div>
+<div id="filters">
+<label>Year<select id="year"></select></label>
+<label>Market<select id="market"></select></label>
+<label>Channel<select id="channel"></select></label>
+<label id="what">Change<select id="delta"></select></label>
+<button id="reset">Reset</button></div></div>
+
+<div class="metrics"></div>
+<div class="charts"></div>
+<section class="panel" id="table"></section>
+<aside></aside>
+<footer><span>Abdelmalek Barje &nbsp; / &nbsp; Business intelligence portfolio</span><span id="foot"></span>
+</footer>
+</main>
+
+<dialog>
+<button style="float:right" onclick="this.parentNode.close()">Close</button>
+<div id="more"></div></dialog>
+<script>const data=__DATA__;</script>
+<script>/* APP */</script>
+</html>

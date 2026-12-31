@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "c1dfd96eea8cc2b62785",
+  "displayName": "07   Profitability and spend",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 820
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Atelier",
+  "dataColors": [
+    "#52E2BC",
+    "#77B6FF",
+    "#FFAC88",
+    "#C8B6FF",
+    "#FFE19D",
+    "#49B8CB"
+  ],
+  "background": "#102139",
+  "foreground": "#F4F6FB",
+  "tableAccent": "#52E2BC",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#102139"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#F4F6FB"
+              }
+            },
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#091526"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

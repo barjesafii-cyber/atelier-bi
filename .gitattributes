@@ -1,0 +1,13 @@
+* text=auto eol=lf
+# CSV snapshots are embedded byte-for-byte in the semantic model.
+*.csv -text
+*.png binary
+*.pdf binary
+*.zip binary
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+# Standalone exports assembled from web/ and data/ by the Python builders.
+/Dashboard.html linguist-generated=true
+/SmallStore/Dashboard-1440.html linguist-generated=true

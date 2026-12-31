@@ -8,7 +8,7 @@ Atelier is a fictional home-decor business. All records are generated. No compan
 * **SmallStore/Dashboard-1440.html** runs independently with 1,440 sampled orders, averaging 60 per month. First order, segment and recency are recalculated within the sample. Customers are reindexed. Shared dimensions remain in data. Forecast this sample at store level only. The sample is for scale comparison, not representative retention analysis.
 * **Atelier-Case-Study.pdf** contains a decision brief, eight dashboards and methods. It uses the web implementation. The profitability page illustrates +10% spend at fixed demand. The outlook page uses a +5% scenario. Both sliders start at zero online.
 * **PowerBI/Atelier.pbip** is the editable Power BI Desktop project. Extract the entire ZIP to a short path before opening it. Keep both sibling folders together. Use Refresh to materialize the embedded Power Query data. If needed open Atelier.Report/definition.pbir in Desktop. Use a single value for Scenario Change. There is no PBIX or cached binary model. The report and model were checked structurally but neither loaded nor executed in Power BI Desktop. No deployment or account access is needed for the web report.
-* **analysis/** contains the DAX query, optional Power Query CSV loader, SQLite views, monthly analysis, cohort retention and a historical forecast test. **screenshots/** contains the eight web report renders.
+* **src/** contains Python scripts, the exported DAX query, optional Power Query CSV loader and SQLite views. **analysis/** contains monthly analysis, cohort retention and a historical forecast test. **screenshots/** contains the eight web report renders.
 
 ## What the numbers suggest
 Sales grew 9.2% in 2025, short of the 10% target. Contribution rose by 3.6%. Contribution margin slipped from 21.13% to 20.05%. Test higher basket values for cushions and examine rug returns. Affiliate shows high attributed ROAS but a smaller base than search. Use a controlled experiment before moving significant budget.
@@ -25,14 +25,16 @@ RFM uses days from last purchase to 31 December 2025, number of orders and net s
 For January–June 2026 multiply the matching 2025 month by H2 2025 sales divided by H2 2024 sales. For the historical holdout, train only through June 2025 and predict H2 2025 from H2 2024 with H1 growth. Weighted absolute percentage error = sum of absolute forecast errors divided by total actual sales. The ±10% bounds are scenarios. Two years are insufficient to validate long-term seasonality.
 
 ## Rebuild from source
-Run these commands from this folder using Python 3.12. Data, SQL, web and Power BI build scripts use the standard library. Run on a copy, as the Power BI builder rewrites generated files. The printed report and screenshots are reviewed snapshots of the baseline run.
+Run these commands from this folder using Python 3.12. Data, SQL, web and Power BI build scripts use the standard library. Run on a copy, as the Power BI builder rewrites generated files. Run verification without Python’s optimization flag so assertions remain enabled. The printed report and screenshots are reviewed snapshots of the baseline run.
 
-    python src/generate.py
-    python src/check.py
-    python src/build_web.py
-    python src/small.py
-    python src/build_powerbi.py
-    python src/validate.py
+    python src/python/generate.py
+    python src/python/check.py
+    python src/python/build_web.py
+    python src/python/small.py
+    python src/python/build_powerbi.py
+    python src/python/validate.py
+    python src/python/margin.py
+    python src/python/verify_release.py
 
 Seed 71629 controls the main data. The comparison sample uses seed 102. The generator simulates order seasonality and variation in product costs, returns, acquisition and basket size. Any conclusions apply only to this simulation.
 
