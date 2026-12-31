@@ -1,0 +1,121 @@
+Category,Product,Units,ReturnPct,RevenueUSD,ContributionUSD,CategoryRank
+Cushions,Cushion Sol 1,829,2.5,37047.86,3254.41,1
+Cushions,Cushion Lune 2,605,3.68,27403.57,3177.25,2
+Cushions,Cushion Mira 1,1045,2.88,39316.3,1371.15,3
+Cushions,Cushion Sol 2,536,3.57,24079.55,1353.7,4
+Cushions,Cushion Lune 3,428,2.71,17039.0,229.18,5
+Cushions,Cushion Alba 1,692,2.62,23321.1,9.45,6
+Cushions,Cushion Lune 4,438,4.13,17499.26,-166.12,7
+Cushions,Cushion Dune 3,465,2.45,17023.46,-536.15,8
+Cushions,Cushion Alba 2,521,3.99,17025.01,-1275.89,9
+Cushions,Cushion Dune 2,533,3.69,16523.39,-1366.94,10
+Cushions,Cushion Dune 1,810,4.3,26785.23,-1595.01,11
+Cushions,Cushion Dune 4,436,3.07,11818.01,-2183.24,12
+Cushions,Cushion Sol 4,383,4.05,8957.73,-2535.29,13
+Cushions,Cushion Alba 4,421,4.43,11711.18,-2602.58,14
+Cushions,Cushion Mira 3,480,3.23,13848.29,-2804.72,15
+Cushions,Cushion Mira 4,376,2.06,8175.24,-2933.0,16
+Cushions,Cushion Sol 3,448,2.28,9444.6,-3438.61,17
+Cushions,Cushion Mira 2,626,3.33,16864.45,-3532.69,18
+Cushions,Cushion Alba 3,455,2.91,9533.78,-3910.1,19
+Cushions,Cushion Lune 1,1846,2.99,35611.31,-14973.96,20
+Lighting,Lamp Lune 1,1535,7.39,176238.88,55493.46,1
+Lighting,Lamp Sol 1,744,6.91,99599.29,29587.18,2
+Lighting,Lamp Dune 3,436,7.35,57676.56,17817.85,3
+Lighting,Lamp Lune 4,391,6.6,51700.07,13950.16,4
+Lighting,Lamp Mira 1,879,4.94,67475.0,13760.33,5
+Lighting,Lamp Sol 4,371,6.36,44466.45,13490.72,6
+Lighting,Lamp Dune 1,641,7.73,58904.73,13135.14,7
+Lighting,Lamp Alba 2,426,6.99,45736.75,12398.65,8
+Lighting,Lamp Mira 3,387,5.9,46400.86,11830.45,9
+Lighting,Lamp Alba 3,364,5.42,41834.95,11374.13,10
+Lighting,Lamp Sol 3,394,4.9,39064.97,11169.83,11
+Lighting,Lamp Mira 2,532,5.5,47920.04,11025.55,12
+Lighting,Lamp Lune 2,547,7.47,47345.11,10885.56,13
+Lighting,Lamp Alba 4,352,7.25,41544.85,10485.05,14
+Lighting,Lamp Alba 1,555,10.23,43557.49,9769.92,15
+Lighting,Lamp Dune 4,308,4.96,34775.89,9301.71,16
+Lighting,Lamp Dune 2,414,9.63,28377.37,5310.03,17
+Lighting,Lamp Mira 4,382,5.42,24234.14,3914.46,18
+Lighting,Lamp Sol 2,449,7.41,27720.38,2297.74,19
+Lighting,Lamp Lune 3,417,7.55,24553.28,2260.67,20
+Rugs,Rug Lune 1,1173,11.76,226417.36,61482.61,1
+Rugs,Rug Mira 1,629,13.5,113542.89,27142.79,2
+Rugs,Rug Alba 3,270,11.74,57756.7,13549.4,3
+Rugs,Rug Dune 2,306,12.4,47445.04,10903.73,4
+Rugs,Rug Sol 4,231,14.92,42381.46,10150.49,5
+Rugs,Rug Alba 2,318,16.54,47986.46,9778.67,6
+Rugs,Rug Sol 1,536,15.42,64485.66,9393.99,7
+Rugs,Rug Sol 3,312,11.21,42957.9,9347.53,8
+Rugs,Rug Sol 2,386,16.94,58178.36,8800.27,9
+Rugs,Rug Lune 2,396,12.25,49146.28,8337.88,10
+Rugs,Rug Mira 3,303,15.16,47249.63,7583.01,11
+Rugs,Rug Dune 3,282,14.91,38561.55,6733.14,12
+Rugs,Rug Alba 4,257,15.31,37654.95,6341.7,13
+Rugs,Rug Mira 2,341,18.84,42781.32,5285.53,14
+Rugs,Rug Dune 4,251,18.65,35248.27,5269.78,15
+Rugs,Rug Lune 4,260,13.93,35890.26,5059.62,16
+Rugs,Rug Alba 1,453,12.94,39587.0,4705.94,17
+Rugs,Rug Mira 4,296,15.32,27464.68,3453.74,18
+Rugs,Rug Lune 3,311,15.06,31894.47,3166.85,19
+Rugs,Rug Dune 1,460,15.32,42657.04,2230.14,20
+Tableware,Dinner set Sol 1,837,7.96,69411.29,14244.32,1
+Tableware,Dinner set Dune 2,546,5.47,44562.93,10714.01,2
+Tableware,Dinner set Mira 4,408,9.48,34208.12,8494.75,3
+Tableware,Dinner set Lune 3,477,8.42,41728.26,8354.93,4
+Tableware,Dinner set Lune 1,1703,7.16,87508.15,7875.54,5
+Tableware,Dinner set Alba 1,643,9.94,38146.75,5613.05,6
+Tableware,Dinner set Mira 1,950,6.95,51309.85,4318.07,7
+Tableware,Dinner set Mira 2,587,8.11,34992.63,4080.23,8
+Tableware,Dinner set Lune 2,575,7.62,34496.45,3997.43,9
+Tableware,Dinner set Dune 3,424,7.26,25196.78,3149.18,10
+Tableware,Dinner set Mira 3,454,9.34,28782.11,2198.65,11
+Tableware,Dinner set Lune 4,443,9.62,26630.96,2162.36,12
+Tableware,Dinner set Sol 3,465,9.29,22554.13,1026.79,13
+Tableware,Dinner set Dune 4,384,8.47,19312.65,805.43,14
+Tableware,Dinner set Alba 2,522,8.31,22158.67,201.82,15
+Tableware,Dinner set Alba 3,418,6.94,18539.73,-80.95,16
+Tableware,Dinner set Sol 4,390,6.13,16461.52,-564.68,17
+Tableware,Dinner set Dune 1,687,6.37,31584.05,-919.7,18
+Tableware,Dinner set Sol 2,488,4.29,20892.5,-1339.8,19
+Tableware,Dinner set Alba 4,389,5.98,14917.24,-1593.88,20
+Vases,Vase Lune 1,1136,9.11,72110.43,12395.75,1
+Vases,Vase Sol 1,564,11.32,33648.63,3633.8,2
+Vases,Vase Mira 2,402,6.69,22449.3,2399.81,3
+Vases,Vase Mira 3,312,9.24,19088.01,2172.92,4
+Vases,Vase Lune 2,384,7.96,20389.31,1974.96,5
+Vases,Vase Mira 1,661,9.84,32478.31,1573.09,6
+Vases,Vase Sol 3,291,9.87,15022.13,1423.4,7
+Vases,Vase Alba 1,388,6.78,17614.23,1119.54,8
+Vases,Vase Alba 4,267,10.05,14236.64,626.47,9
+Vases,Vase Lune 4,290,7.41,14434.47,550.07,10
+Vases,Vase Dune 2,348,8.71,15425.25,410.77,11
+Vases,Vase Sol 4,248,7.61,11589.3,290.24,12
+Vases,Vase Dune 4,229,10.06,8502.95,-831.45,13
+Vases,Vase Dune 3,239,9.19,8395.44,-1035.81,14
+Vases,Vase Lune 3,316,9.05,10445.1,-1347.25,15
+Vases,Vase Sol 2,357,7.72,11692.03,-2100.36,16
+Vases,Vase Alba 3,278,7.66,7624.87,-2359.94,17
+Vases,Vase Mira 4,273,12.5,7682.95,-2483.61,18
+Vases,Vase Alba 2,311,11.33,8127.94,-2934.74,19
+Vases,Vase Dune 1,460,7.16,14206.0,-2953.56,20
+Wall art,Canvas Lune 1,2177,4.86,197194.59,78990.06,1
+Wall art,Canvas Mira 1,1266,4.69,117605.82,46784.81,2
+Wall art,Canvas Sol 1,1055,5.19,90201.1,31830.84,3
+Wall art,Canvas Dune 2,657,6.09,67689.06,29446.97,4
+Wall art,Canvas Lune 2,742,4.55,68033.8,26874.74,5
+Wall art,Canvas Dune 1,884,4.74,78195.32,26686.12,6
+Wall art,Canvas Mira 2,735,4.4,66528.87,24283.32,7
+Wall art,Canvas Lune 3,635,3.92,62399.7,23895.5,8
+Wall art,Canvas Sol 3,567,3.97,52566.39,22072.52,9
+Wall art,Canvas Mira 3,632,4.38,57286.12,19529.05,10
+Wall art,Canvas Alba 1,815,6.23,55781.57,19035.46,11
+Wall art,Canvas Alba 4,468,6.01,48447.4,18026.75,12
+Wall art,Canvas Sol 4,513,4.44,46939.76,17760.53,13
+Wall art,Canvas Lune 4,557,4.4,48776.2,16816.77,14
+Wall art,Canvas Dune 4,504,4.0,41123.63,14002.61,15
+Wall art,Canvas Mira 4,525,3.96,38012.01,13437.43,16
+Wall art,Canvas Dune 3,503,5.46,39305.7,13134.58,17
+Wall art,Canvas Alba 3,551,3.56,38274.15,11383.88,18
+Wall art,Canvas Alba 2,665,5.36,38459.73,9730.92,19
+Wall art,Canvas Sol 2,683,3.73,35406.65,6103.75,20
